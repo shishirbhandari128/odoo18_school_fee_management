@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_fee_receipt" model="ir.actions.report">
+        <field name="name">Fee Receipt</field>
+        <field name="model">school.fee.payment</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">school_fee_management.report_fee_receipt</field>
+        <field name="report_file">school_fee_management.report_fee_receipt</field>
+        <field name="binding_model_id" ref="model_school_fee_payment"/>
+        <field name="binding_type">report</field>
+    </record>
+</odoo>

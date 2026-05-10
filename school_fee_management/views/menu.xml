@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ── Top-level App Menu ── -->
+    <!-- Sequence before Discuss (5): empty /odoo after upgrade loads first root app via WebClient._loadDefaultApp. -->
+    <menuitem id="menu_school_fee_root"
+              name="School Fees"
+              sequence="4"
+              action="action_school_student"
+              web_icon="school_fee_management,static/description/logo.png"/>
+
+    <!-- ── Main Sections ── -->
+    <menuitem id="menu_school_fee_main"
+              name="Fee Management"
+              parent="menu_school_fee_root"
+              sequence="10"/>
+
+    <menuitem id="menu_school_config"
+              name="Configuration"
+              parent="menu_school_fee_root"
+              sequence="20"/>
+
+    <!-- ── Fee Management Items ── -->
+    <menuitem id="menu_students"
+              name="Students"
+              parent="menu_school_fee_main"
+              action="action_school_student"
+              sequence="10"/>
+
+    <menuitem id="menu_fee_payments"
+              name="Payments"
+              parent="menu_school_fee_main"
+              action="action_fee_payment"
+              sequence="20"/>
+
+    <!-- ── Configuration Items ── -->
+    <menuitem id="menu_fee_structures"
+              name="Fee Structures"
+              parent="menu_school_config"
+              action="action_fee_structure"
+              sequence="10"/>
+
+</odoo>

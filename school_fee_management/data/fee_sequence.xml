@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Auto-increment Student ID: STU/2024/0001 -->
+    <record id="seq_school_student" model="ir.sequence">
+        <field name="name">School Student</field>
+        <field name="code">school.student</field>
+        <field name="prefix">STU/%(year)s/</field>
+        <field name="padding">4</field>
+        <field name="number_next">1</field>
+        <field name="number_increment">1</field>
+    </record>
+
+    <!-- Auto-increment Receipt No: RCP/2024/0001 -->
+    <record id="seq_fee_payment" model="ir.sequence">
+        <field name="name">Fee Payment Receipt</field>
+        <field name="code">school.fee.payment</field>
+        <field name="prefix">RCP/%(year)s/</field>
+        <field name="padding">4</field>
+        <field name="number_next">1</field>
+        <field name="number_increment">1</field>
+    </record>
+</odoo>

@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_student_manager,student.manager,model_school_student,base.group_user,1,1,1,1
+access_fee_structure_manager,fee.structure.manager,model_school_fee_structure,base.group_user,1,1,1,1
+access_fee_structure_line,fee.structure.line,model_school_fee_structure_line,base.group_user,1,1,1,1
+access_fee_payment_manager,fee.payment.manager,model_school_fee_payment,base.group_user,1,1,1,1
